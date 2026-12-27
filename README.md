@@ -2,7 +2,7 @@
 
 Robotics software engineer and a senior at the University of Michigan studying Robotics Engineering and Computer Science (graduating May 2027). Previously at **H3D** (Sensor Fusion Robotics Engineering Intern) and **Amazon Robotics** (Embedded Software Co-Op). Professional Development Chair on the UMich Robotics Institute Undergraduate Student Council.
 
-My curiosities run from SLAM and perception to middleware, embedded systems and RF (W8UM, the UMich radio club). I still secretly enjoy CAD, even in retirement from my FRC team's design subteam. Outside of robotics: electric guitar (mediocrely), 12 years of classical violin, and espresso snobbery.
+My curiosities run from SLAM and perception to middleware, embedded systems and RF (W8UM, the UMich radio club). I still secretly enjoy CAD, even in retirement from my FRC team's design subteam. Outside of robotics: electric guitar (mediocrely), 12 years of classical violin (forever an enjoyer of Sibelius), and espresso addiction.
 
 🛠️ **[yulei-machine-shop.com](https://yulei-machine-shop.com)**, my 3D portfolio ([source](https://github.com/fuyu27/yulei-machine-shop)) · 💼 [LinkedIn](https://linkedin.com/in/yulei-fu)
 
