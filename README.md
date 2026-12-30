@@ -18,12 +18,10 @@ My curiosities run from SLAM and perception to middleware, embedded systems and 
 | 🏠 **[Machine Shop site](https://github.com/fuyu27/yulei-machine-shop)** | This portfolio: Fusion 360 → Blender → React + three.js |
 | 🏆 **FRC Team 3322** | Captain of 57 students and design lead; FRC World Championships |
 
-More detail on all of it in **[PORTFOLIO.md](PORTFOLIO.md)**.
-
 ## Skills
 
 <p align="center">
-  <a href="PORTFOLIO.md#skills"><img src="./skills-wheel.svg" alt="Radial skills tree across Software, Robotics & Autonomy, Embedded & Electrical, Mechanical & Design, and Leadership; bigger dots are stronger skills" width="460"></a>
+  <img src="./skills-wheel.svg" alt="Radial skills tree across Software, Robotics & Autonomy, Embedded & Electrical, Mechanical & Design, and Leadership; bigger dots are stronger skills" width="460">
 </p>
 
-<p align="center"><sub>Bigger dots are stronger skills. Full list in <a href="PORTFOLIO.md#skills">PORTFOLIO.md</a>, or play with the interactive one on <a href="https://yulei-machine-shop.com">the site</a> (the toolbench).</sub></p>
+<p align="center"><sub>Bigger dots are stronger skills. Play with the interactive one on <a href="https://yulei-machine-shop.com">the site</a> (the toolbench).</sub></p>
